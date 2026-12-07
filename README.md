@@ -1,4 +1,4 @@
-#  API BASE .NET 8 - Clean Architecture  
+#  SSG.backend - .NET 8 - Clean Architecture
 
 Esta API Base está diseñada para acelerar el desarrollo de APIs RESTful utilizando .NET 8 y Clean Architecture. Ofrece una estructura modular, segura y escalable, con las mejores prácticas aplicadas en cada capa.
 
